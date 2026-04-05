@@ -1,0 +1,5 @@
+{
+  "C_Cpp.default.forcedInclude": [
+    "${workspaceFolder}/cp_prelude.hpp"
+  ]
+}
