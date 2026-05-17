@@ -1,6 +1,4 @@
-#include <bits/stdc++.h>
-using namespace std;
-
+//  1,2,3,1,1,3
 class Solution
 {
 public:
@@ -11,15 +9,8 @@ public:
 
         for (int num : nums)
         {
-            if (map.find(num) != map.end())
-            {
-                count += map[num];
-                map[num]++;
-            }
-            else
-            {
-                map[num] = 1;
-            }
+            count += map[num];
+            map[num]++;
         }
 
         return count;
