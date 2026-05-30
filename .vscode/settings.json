@@ -1,5 +1,7 @@
 {
   "C_Cpp.default.forcedInclude": [
     "${workspaceFolder}/cp_prelude.hpp"
-  ]
+  ],
+  "editor.fontSize": 13,
+  "C_Cpp.errorSquiggles": "disabled"
 }
