@@ -10,7 +10,21 @@ public:
         {
             int count = 0;
 
-            if(logs[0] <= )
+            for (auto &log : logs)
+            {
+                if (log[0] <= year && year < log[1])
+                {
+                    count++
+                }
+            }
+
+            if (count > maxPop)
+            {
+                maxPop = count;
+                resultYear = year;
+            }
         }
+
+        return resultYear;
     }
 };
